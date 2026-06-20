@@ -14,13 +14,6 @@ import retrofit2.converter.moshi.MoshiConverterFactory
 import java.util.concurrent.TimeUnit
 import javax.inject.Singleton
 
-/**
- * All network-related singletons live here: Moshi, OkHttpClient (with our interceptors wired
- * in the correct order), Retrofit, and every ApiService interface. As you add more features
- * (e.g. AuthApiService for a real login flow), add one more @Provides function here following
- * the same pattern as provideProductApiService below - don't create a new module per feature
- * for this, one NetworkModule is the standard, clean approach.
- */
 @Module
 @InstallIn(SingletonComponent::class)
 object NetworkModule {

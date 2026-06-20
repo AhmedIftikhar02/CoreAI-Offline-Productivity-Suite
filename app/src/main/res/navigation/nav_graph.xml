@@ -1,16 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
-<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/homeFragment">
+    app:startDestination="@id/modelSetupFragment">
+
 
     <fragment
-        android:id="@+id/homeFragment"
-        android:name="com.example.core_ai_offline.home.presentation.ui.HomeFragment"
-        android:label="@string/home_title"
-        tools:layout="@layout/home_fragment">
+        android:id="@+id/modelSetupFragment"
+        android:name="com.example.core_ai_offline.setup.presentation.ui.ModelSetupFragment"
+        android:label="Setup">
+
+        <action
+            android:id="@+id/action_setup_to_chat"
+            app:destination="@id/chatFragment"
+            app:popUpTo="@id/modelSetupFragment"
+            app:popUpToInclusive="true" />
     </fragment>
 
 
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.core_ai_offline.chat.presentation.ui.ChatFragment"
+        android:label="Chat">
+
+        <action
+            android:id="@+id/action_chat_to_notes"
+            app:destination="@id/notesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.example.core_ai_offline.notes.presentation.ui.NotesFragment"
+        android:label="Notes">
+
+        <action
+            android:id="@+id/action_notes_to_flashcards"
+            app:destination="@id/flashcardsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/flashcardsFragment"
+        android:name="com.example.core_ai_offline.notes.presentation.ui.FlashcardsFragment"
+        android:label="Flashcards" />
+
+    <fragment
+        android:id="@+id/voiceFragment"
+        android:name="com.example.core_ai_offline.voice.presentation.ui.VoiceFragment"
+        android:label="Voice" />
+
 </navigation>
+
+
+
+<!--<navigation xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:id="@+id/nav_graph"-->
+<!--    app:startDestination="@id/homeFragment">-->
+
+<!--    <fragment-->
+<!--        android:id="@+id/homeFragment"-->
+<!--        android:name="com.example.core_ai_offline.home.presentation.ui.HomeFragment"-->
+<!--        android:label="@string/home_title"-->
+<!--        tools:layout="@layout/home_fragment">-->
+<!--    </fragment>-->
+
+
+<!--</navigation>-->

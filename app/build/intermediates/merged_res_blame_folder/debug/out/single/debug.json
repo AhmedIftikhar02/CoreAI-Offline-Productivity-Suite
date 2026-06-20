@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_widget_state_layout.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\widget_state_layout.xml"
+    },
+    {
+        "merged": "com.example.core_ai_offline.app-merged_res-71:/layout_activity_main.xml.flat",
+        "source": "com.example.core_ai_offline.app-main-73:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_badge_pill.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_badge_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_fragment_voice.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_voice.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_edittext_filled.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_edittext_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_fragment_model_setup.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_model_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.core_ai_offline.app-merged_res-71:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.core_ai_offline.app-main-73:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_bubble_model.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_bubble_model.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_fragment_chat.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_fragment_flashcards.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_flashcards.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_button_outline.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_home_fragment.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\home_fragment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_card_outlined.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_card_outlined.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_edittext_outline.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_edittext_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_fragment_notes.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_bubble_user.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_bubble_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_pulse_ring.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_pulse_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_item_chat_message.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\item_chat_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\drawable_bg_button_primary_gradient.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\drawable\\bg_button_primary_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-merged_res-71:\\layout_item_action_item.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\item_action_item.xml"
+    }
+]

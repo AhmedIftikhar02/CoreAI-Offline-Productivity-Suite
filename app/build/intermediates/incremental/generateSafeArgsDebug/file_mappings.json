@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.example.core_ai_offline.setup.presentation.ui.ModelSetupFragmentDirections","com.example.core_ai_offline.chat.presentation.ui.ChatFragmentDirections","com.example.core_ai_offline.notes.presentation.ui.NotesFragmentDirections"]}]

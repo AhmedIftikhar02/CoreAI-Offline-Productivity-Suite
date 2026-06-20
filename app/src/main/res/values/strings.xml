@@ -12,4 +12,57 @@
     <!-- Home feature -->
     <string name="home_title">HOME</string>
     <string name="home_empty">No products found.</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_voice">Voice</string>
+
+    <!-- Chat screen -->
+    <string name="hint_message">Message CoreAI…</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_new_session">New session</string>
+    <string name="label_loading_model">Loading AI model…</string>
+
+    <!-- Notes screen -->
+    <string name="hint_note_title">Title</string>
+    <string name="hint_note_content">Note content…</string>
+    <string name="btn_save_note">Save Note</string>
+    <string name="btn_summarize">Summarize</string>
+    <string name="btn_flashcards">Flashcards</string>
+    <string name="btn_fix_grammar">Fix Grammar</string>
+    <string name="btn_delete_note">Delete</string>
+    <string name="label_ai_summary">AI Summary</string>
+    <string name="label_corrected">Corrected Text</string>
+
+    <!-- Flashcards screen -->
+    <string name="label_tap_to_flip">Tap to flip</string>
+    <string name="btn_previous">← Prev</string>
+    <string name="btn_next">Next →</string>
+
+    <!-- Voice screen -->
+    <string name="btn_mic_idle">🎙 Speak</string>
+    <string name="btn_mic_stop">■ Stop</string>
+    <string name="btn_mic_parsing">Parsing…</string>
+    <string name="label_pending_tasks">Pending Tasks</string>
+    <string name="btn_clear_done">Clear Done</string>
+    <string name="empty_voice_hint">Tap the mic and speak your tasks.\nCoreAI will extract and organize them.</string>
+
+    <!-- Errors / feedback -->
+    <string name="error_mic_permission">Microphone permission required for voice input</string>
+    <string name="msg_note_saved">Note saved</string>
+    <string name="msg_session_deleted">Session deleted</string>
+    <string name="msg_tasks_extracted">Tasks extracted!</string>
+    <string name="msg_reminder_scheduled">Reminder scheduled ✓</string>
+    <string name="msg_title_content_required">Title and content required</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_note_title">Delete note?</string>
+    <string name="dialog_delete_note_message">This cannot be undone.</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+
+
 </resources>

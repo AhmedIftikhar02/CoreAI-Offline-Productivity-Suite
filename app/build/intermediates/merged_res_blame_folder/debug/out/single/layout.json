@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\widget_state_layout.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\widget_state_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\fragment_chat.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\home_fragment.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\home_fragment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\fragment_voice.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_voice.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\item_chat_message.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\item_chat_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\item_action_item.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\item_action_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\fragment_notes.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\fragment_model_setup.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_model_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-mergeDebugResources-70:\\layout\\fragment_flashcards.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.example.core_ai_offline.app-main-73:\\layout\\fragment_flashcards.xml"
+    },
+    {
+        "merged": "com.example.core_ai_offline.app-mergeDebugResources-70:/layout/activity_main.xml",
+        "source": "com.example.core_ai_offline.app-main-73:/layout/activity_main.xml"
+    }
+]

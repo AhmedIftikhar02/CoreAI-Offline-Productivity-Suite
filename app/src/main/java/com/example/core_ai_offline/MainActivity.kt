@@ -1,43 +1,36 @@
 package com.example.core_ai_offline
 
-import com.example.core_ai_offline.base.BaseActivity
-import com.example.core_ai_offline.common.bus.LoginEventBus
-import com.example.core_ai_offline.common.bus.SessionEvent
-import com.example.core_ai_offline.common.extensions.collectLifecycleFlowActivity
+import android.os.Bundle
+import androidx.activity.viewModels
+import androidx.appcompat.app.AppCompatActivity
+import androidx.navigation.NavController
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
 import com.example.core_ai_offline.databinding.ActivityMainBinding
 import dagger.hilt.android.AndroidEntryPoint
-import javax.inject.Inject
 
-/**
- * Single-activity host for the whole app (requirement: single-activity + Navigation
- * Component). Every screen is a Fragment inside navHostFragment - see res/navigation/
- * nav_graph.xml for the destinations.
- *
- * Also the one place that reacts to global session events (LoginEventBus) - e.g. when
- * SessionManager.clearSession() fires LoggedOut from anywhere in the app (a 401 from any
- * API call, a manual logout button, etc.), this is where you'd navigate to an auth flow and
- * clear the back stack, regardless of which screen triggered it.
- */
 @AndroidEntryPoint
-class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::inflate) {
+class MainActivity : AppCompatActivity() {
 
-    @Inject lateinit var loginEventBus: LoginEventBus
+    private lateinit var binding: ActivityMainBinding
+    private lateinit var navController: NavController
 
-    override fun setupViews() {
-        // Nothing to set up directly - Nav Component handles the Fragment swapping via
-        // the FragmentContainerView declared in activity_main.xml.
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupNavigation()
     }
 
-    override fun observeData() {
-        loginEventBus.events.collectLifecycleFlowActivity(this) { event ->
-            when (event) {
-                is SessionEvent.LoggedOut, is SessionEvent.SessionExpired -> {
-                    // TODO once you add a real auth flow + nav graph destinations:
-                    // val navHost = supportFragmentManager.findFragmentById(R.id.navHostFragment) as NavHostFragment
-                    // navHost.navController.navigate(R.id.authFragment) // popUpTo to clear back stack
-                }
-                is SessionEvent.LoggedIn -> Unit
-            }
-        }
+    private fun setupNavigation() {
+        val navHostFragment = supportFragmentManager
+            .findFragmentById(R.id.nav_host_fragment) as NavHostFragment
+        navController = navHostFragment.navController
+
+        // Bottom navigation wired to nav graph destinations
+        binding.bottomNavigation.setupWithNavController(navController)
     }
+
+    override fun onSupportNavigateUp(): Boolean =
+        navController.navigateUp() || super.onSupportNavigateUp()
 }
